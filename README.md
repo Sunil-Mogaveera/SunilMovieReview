@@ -65,6 +65,7 @@ model inputs
 Regression and Keras
 LSTM; evaluate and
 compare results
+
 Day 5                   Deployment and          Build the Streamlit
 submission              review analyser,
 prepare the report,
